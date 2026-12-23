@@ -24,7 +24,7 @@ role       : Consultant SAP / ABAP Developer
 location   : Paris, France
 status     : Employed 
 passions   : [ politics, history, computers, coding, crypto markets ]
-languages:   [ French, English, Spanish ]
+languages  : [ French, English, Spanish ]
 outside    : [ music, skiing, dance, pastries ]
 dislikes   : [ spiders, shopping, cops ]
 building   : websites, applications & tools that actually matter
